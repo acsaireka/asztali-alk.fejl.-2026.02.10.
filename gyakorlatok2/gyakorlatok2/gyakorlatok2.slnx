@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="../2dTomb/2dTomb.csproj" Id="dc255c95-ba26-41ba-a825-02ca28150e40" />
+  <Project Path="../LINQ/LINQ.csproj" Id="056b85a3-90bd-477f-9267-d7415fb77dd4" />
+  <Project Path="../Lista/Lista.csproj" Id="87227714-ca6e-442f-b522-e54b9497f8de" />
+  <Project Path="../Metodus1/Metodus1.csproj" Id="794798d0-1dd5-48af-8488-2038f530b202" />
+  <Project Path="../Metodus2/Metodus2.csproj" Id="4fe13f13-1cea-4019-a8d9-a50b91480861" />
+  <Project Path="../Metodus3/Metodus3.csproj" Id="828933b1-a49c-439f-b98d-efa71d9cf43e" />
+  <Project Path="../Metodus4/Metodus4.csproj" Id="39b9e0ea-861f-4002-aad5-648d27a6f626" />
+  <Project Path="Exceptiom/Exception.csproj" Id="d5996775-74cd-46a4-9bf3-5e03aa8c7bc7" />
+</Solution>
